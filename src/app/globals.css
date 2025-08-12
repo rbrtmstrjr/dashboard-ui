@@ -1,4 +1,4 @@
-@import "tailwindcss";
+/* Base styles - Tailwind CSS is imported via theme files */
 
 :root {
   --background: #ffffff;

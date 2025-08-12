@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+/* Light Theme - Component-specific colors referencing global tokens */
+:root {
+  /* Layout Colors */
+  --navbar-bg: var(--color-neutral-50);
+  --navbar-text: var(--color-neutral-900);
+  --navbar-border: var(--color-neutral-200);
+
+  --sidebar-bg: var(--color-neutral-50);
+  --sidebar-text: var(--color-neutral-900);
+  --sidebar-border: var(--color-neutral-200);
+  --sidebar-hover: var(--color-neutral-100);
+  --sidebar-active: var(--color-lime-50);
+  --sidebar-active-text: var(--color-lime-600);
+
+  --main-bg: var(--color-neutral-50);
+  --main-text: var(--color-neutral-900);
+
+  --footer-bg: var(--color-neutral-100);
+  --footer-text: var(--color-neutral-600);
+  --footer-border: var(--color-neutral-200);
+
+  /* Card Colors */
+  --card-bg: var(--color-neutral-50);
+  --card-border: var(--color-neutral-200);
+  --card-shadow: none;
+  --card-hover-shadow: none;
+
+  --card-header-bg: var(--color-neutral-50);
+  --card-header-border: var(--color-neutral-200);
+
+  --card-body-bg: var(--color-neutral-50);
+  --card-footer-bg: var(--color-neutral-50);
+
+  /* Text Colors */
+  --text-primary: var(--color-neutral-900);
+  --text-secondary: var(--color-neutral-600);
+  --text-muted: var(--color-neutral-500);
+  --text-inverse: var(--color-neutral-50);
+
+  --text-link: var(--color-lime-600);
+  --text-link-hover: var(--color-lime-700);
+
+  /* Button Colors */
+  --btn-primary-bg: var(--color-lime-500);
+  --btn-primary-text: var(--color-neutral-50);
+  --btn-primary-hover: var(--color-lime-600);
+  --btn-primary-active: var(--color-lime-700);
+
+  --btn-secondary-bg: var(--color-neutral-100);
+  --btn-secondary-text: var(--color-neutral-900);
+  --btn-secondary-hover: var(--color-neutral-200);
+  --btn-secondary-active: var(--color-neutral-300);
+
+  --btn-ghost-bg: transparent;
+  --btn-ghost-text: var(--color-neutral-700);
+  --btn-ghost-hover: var(--color-neutral-100);
+  --btn-ghost-active: var(--color-neutral-200);
+
+  --btn-destructive-bg: var(--color-error-500);
+  --btn-destructive-text: var(--color-neutral-50);
+  --btn-destructive-hover: var(--color-error-600);
+  --btn-destructive-active: var(--color-error-700);
+
+  /* Form Colors */
+  --input-bg: var(--color-neutral-50);
+  --input-border: var(--color-neutral-300);
+  --input-focus-border: var(--color-lime-500);
+  --input-focus-ring: var(--color-lime-200);
+  --input-text: var(--color-neutral-900);
+  --input-placeholder: var(--color-neutral-500);
+
+  --label-text: var(--color-neutral-700);
+  --help-text: var(--color-neutral-500);
+
+  /* Table Colors */
+  --table-header-bg: var(--color-neutral-100);
+  --table-header-text: var(--color-neutral-700);
+  --table-row-bg: var(--color-neutral-50);
+  --table-row-hover: var(--color-neutral-100);
+  --table-border: var(--color-neutral-200);
+  --table-text: var(--color-neutral-900);
+
+  /* Status Colors */
+  --status-success-bg: var(--color-lime-50);
+  --status-success-text: var(--color-lime-700);
+  --status-success-border: var(--color-lime-200);
+
+  --status-warning-bg: var(--color-warning-50);
+  --status-warning-text: var(--color-warning-700);
+  --status-warning-border: var(--color-warning-200);
+
+  --status-error-bg: var(--color-error-50);
+  --status-error-text: var(--color-error-700);
+  --status-error-border: var(--color-error-200);
+
+  --status-info-bg: var(--color-info-50);
+  --status-info-text: var(--color-info-700);
+  --status-info-border: var(--color-info-200);
+
+  /* Navigation Colors */
+  --nav-link-text: var(--color-neutral-700);
+  --nav-link-hover: var(--color-lime-600);
+  --nav-link-active: var(--color-lime-600);
+  --nav-link-active-bg: var(--color-lime-50);
+
+  /* Modal & Overlay Colors */
+  --modal-bg: var(--color-neutral-50);
+  --modal-border: var(--color-neutral-200);
+  --modal-shadow: none;
+
+  --overlay-bg: rgb(0 0 0 / 0.5);
+  --backdrop-blur: blur(4px);
+
+  /* Chart Colors */
+  --chart-grid: var(--color-neutral-200);
+  --chart-text: var(--color-neutral-600);
+  --chart-tooltip-bg: var(--color-neutral-900);
+  --chart-tooltip-text: var(--color-neutral-50);
+
+  --chart-color-1: var(--color-lime-500);
+  --chart-color-2: var(--color-lime-300);
+  --chart-color-3: var(--color-lime-700);
+  --chart-color-4: var(--color-info-500);
+  --chart-color-5: var(--color-neutral-500);
+}
